@@ -1,4 +1,4 @@
-# ENCOR 350-401 — EXPRESS Plan (v4 — Interview & 200k+ Edition)
+# ENCOR 350-401 — EXPRESS Plan (v4 — Interview Edition)
 
 **⚠️ EXPRESS/compressed version — accelerated job-readiness only.**
 **Full version:** `ENCOR-Study-Plan-TwoPass.md` (24–26 weeks, both passes, all domains).
@@ -7,7 +7,7 @@
 **Changes in v4 vs v3:**
 - Added **Block 1.5 (L2 & FHRP Sanity Check)** — fast interview filter check (no heavy labs, uses your existing `ENCOR-Practice-Questions.md`).
 - Expanded **Block 3 (BGP)** bullets & oral drill to explicitly cover `Originator_ID`/`Cluster_List`, `next-hop-self`, filtering, and `BFD`.
-- Refocused **Block 4 (Security)** for real-world 200k+ interviews: downgraded IOS ZBFW to concept-only (leverage your real Ideco NGFW deployment experience instead) and replaced ZBFW lab time with **GRE/IPsec + MTU/MSS**, **NAT Order of Operations**, and **VRF-Lite**.
+- Refocused **Block 4 (Security)** for real-world interviews: downgraded IOS ZBFW to concept-only (leverage real NGFW deployment experience instead) and replaced ZBFW lab time with **GRE/IPsec + MTU/MSS**, **NAT Order of Operations**, and **VRF-Lite**.
 - Added a **Market Recon milestone** right after Block 3 (OSPF + BGP) — don't wait for 100% completion to test the market.
 
 **Excluded entirely:** SD-WAN, SD-Access, Wireless, Multicast, QoS, Network Assurance, Automation (lean on real Oxidized/scripting experience if asked).
@@ -41,7 +41,7 @@
 
 ## Block 1.5 — L2 & FHRP Sanity Check (~2–3h, no labs)
 
-*Why added:* Even if you are strong in L2 from work, interviewers at the 200k+ level use STP/MSTP, LACP, and FHRP as quick filter questions. Don't lab it — just verify there are no blind spots.
+*Why added:* Even if you are strong in L2 from work, interviewers at the Middle/Middle+ level use STP/MSTP, LACP, and FHRP as quick filter questions. Don't lab it — just verify there are no blind spots.
 
 **Self-test first (closed-book):**
 - `ENCOR-Practice-Questions.md` → **Block 3A** (L2: STP, VLANs, EtherChannel) + **Block 3C** questions `3C.7`–`3C.9` (FHRP).
@@ -129,11 +129,11 @@
 - `51-Configure and Verify Device Access Control`
 - `52-Configure and Verify Access Control Lists`
 - `53-Configure and Verify Control Plane Policing (CoPP)`
-- `54-Zone-Based Firewall (ZBFW)` *(watch for concepts only — skip the IOS ZBFW lab; you deploy Ideco NGFW in prod)*
+- `54-Zone-Based Firewall (ZBFW)` *(watch for concepts only — skip the IOS ZBFW lab; leverage real NGFW deployment experience)*
 
 **OCG:** Read Ch. 25, 26 in full. Ch. 27, 28 as a light pass (concept-level: MACsec, TrustSec/SGT, L2 hardening — no lab).
 
-**GNS3vault labs + CLI Drills** (refocused for 200k+ interviews):
+**GNS3vault labs + CLI Drills** (refocused for Middle/Middle+ interviews):
 1. `aaa-authentication` (`Security/`) — RADIUS, TACACS+, local fallback
 2. `standard-access-list` → `extended-access-list` → `named-access-list` (`Security/`) — core three
 3. `control-place-policing` (`Security/`) — MQC policy for control-plane
@@ -146,7 +146,7 @@
 - CoPP placement — what it protects and how MQC classifies control-plane traffic.
 - IPsec (IKEv1/v2 phases, ESP vs AH, NAT-T UDP/4500, DPD) + **MTU/MSS/PMTUD** (why ping works while HTTPS/SSH hangs over a tunnel).
 - NAT Order of Operations (inside→outside: route then NAT; outside→inside: un-NAT then route).
-- **Ideco NGFW talking points:** be ready to explain how you design zones, stateful inspection, NAT, and IPsec/VPN policies on a real NGFW in production.
+- **NGFW talking points:** be ready to explain how you design zones, stateful inspection, NAT, and IPsec/VPN policies on a real NGFW in production.
 
 **Oral drill (~1h):** dialogue format — include scenario: *"IPsec tunnel is up, ping works, HTTPS/SSH hangs — troubleshoot"*.
 
