@@ -39,7 +39,7 @@ Confidence: __ /5
 - [x] CBT 31 OSPF Summarization/Filtering
 - [x] CBT 32 OSPF NSSA
 - [x] CBT 33 OSPFv3/IPv6
-- [ ] ENARSI OCG Ch.6 OSPF (full read)
+- [x] ENARSI OCG Ch.6 OSPF (full read)
 - [ ] ENARSI OCG Ch.7 Advanced OSPF (full read)
 - [ ] ENARSI OCG Ch.8 Troubleshooting OSPFv2 (full read)
 - [ ] ENARSI OCG Ch.9–10 OSPFv3 (light pass / optional)
